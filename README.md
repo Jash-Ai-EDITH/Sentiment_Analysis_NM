@@ -25,7 +25,7 @@ Follow these steps to set up the project environment:
 1. *Clone the Repository*: Start by cloning the project repository to your local machine using Git. Open your terminal and run the following command:
 
    shell
-   git clone https:
+   git clone https: //github.com/Jash-Ai-EDITH/Sentiment_Analysis_NM
    
 
 2. *Navigate to the Project Directory*: Move into the project directory:
